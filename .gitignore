@@ -1,0 +1,18 @@
+node_modules
+dist
+dist-ssr
+dist-standalone
+.smoke
+*.local
+.vite
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+
+# Logs
+logs
+*.log
+npm-debug.log*

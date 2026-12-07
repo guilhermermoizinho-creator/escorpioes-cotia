@@ -1,0 +1,116 @@
+/* =========================================================
+   Design tokens — Escorpiões em Cotia
+   Paleta institucional derivada da referência visual:
+   verde muito escuro (menu), verde médio (ativo/ações),
+   verde muito claro (cards), branco (conteúdo).
+   ========================================================= */
+
+:root {
+  /* ---- Superfícies ---- */
+  --surface-window: #e9f1e7; /* moldura da "janela" do sistema */
+  --surface-chrome: #f2f7f0; /* barra superior clara */
+  --surface-app: #ffffff; /* área de conteúdo */
+  --surface-card: #f3f8f2; /* cards claros */
+  --surface-card-hover: #eaf3e8;
+  --surface-sunken: #f7faf6; /* blocos internos / tabelas */
+
+  /* ---- Verdes ---- */
+  --green-900: #14371f; /* menu lateral */
+  --green-800: #1a4527;
+  --green-700: #1f5232;
+  --green-600: #2a6b43; /* verde médio — ações */
+  --green-500: #34804f;
+  --green-300: #8fbf9e;
+  --green-200: #cfe3c7; /* item ativo do menu */
+  --green-100: #e2eede;
+  --green-50: #eff6ed;
+
+  /* ---- Texto ---- */
+  --ink-strong: #12251a;
+  --ink: #1f3327;
+  --ink-muted: #5c6f63;
+  --ink-soft: #7d8d83;
+  --ink-on-dark: #eaf2e7;
+  --ink-on-dark-muted: #a9c2b0;
+
+  /* ---- Bordas / linhas ---- */
+  --line: #e0ebdd;
+  --line-strong: #cddec8;
+  --line-dark: rgba(255, 255, 255, 0.1);
+
+  /* ---- Estados semânticos ---- */
+  --danger: #b3261e;
+  --danger-bg: #fdf1f0;
+  --danger-line: #f2c9c5;
+  --warning: #9a6200;
+  --warning-bg: #fdf6e8;
+  --warning-line: #efdcb4;
+  --info: #1d5aa8;
+  --info-bg: #eef4fc;
+  --info-line: #cddff3;
+  --success: #1f6b3d;
+  --success-bg: #edf6ef;
+  --success-line: #c7e2cf;
+
+  /* ---- Séries de gráficos (paleta validada p/ daltonismo) ---- */
+  --series-1: #2a78d6; /* azul */
+  --series-2: #eb6834; /* laranja */
+  --series-3: #1baf7a; /* aqua */
+  --chart-grid: #e4ece1;
+  --chart-axis: #b9cdb3;
+  --chart-ink: #5c6f63;
+  --chart-brand: #2a6b43;
+
+  /* ---- Raios ---- */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 20px;
+  --r-pill: 999px;
+
+  /* ---- Sombras ---- */
+  --shadow-xs: 0 1px 2px rgba(18, 37, 26, 0.05);
+  --shadow-sm: 0 1px 3px rgba(18, 37, 26, 0.06), 0 1px 2px rgba(18, 37, 26, 0.04);
+  --shadow-md: 0 4px 14px rgba(18, 37, 26, 0.08), 0 1px 3px rgba(18, 37, 26, 0.05);
+  --shadow-lg: 0 12px 32px rgba(18, 37, 26, 0.12), 0 2px 8px rgba(18, 37, 26, 0.06);
+  --shadow-window: 0 18px 50px rgba(18, 37, 26, 0.14);
+
+  /* ---- Espaçamento ---- */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-7: 32px;
+  --sp-8: 40px;
+  --sp-9: 56px;
+
+  /* ---- Tipografia ---- */
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial,
+    sans-serif;
+
+  /* ---- Layout ---- */
+  --sidebar-w: 268px;
+  --topbar-h: 44px;
+  --content-max: 1080px;
+
+  /* ---- Movimento ---- */
+  --ease: cubic-bezier(0.32, 0.72, 0.3, 1);
+  --t-fast: 140ms;
+  --t-base: 220ms;
+  --t-slow: 380ms;
+
+  --focus-ring: 0 0 0 3px rgba(42, 107, 67, 0.28);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

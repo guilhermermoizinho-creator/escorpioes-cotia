@@ -114,7 +114,7 @@ export default function Home() {
       </Section>
 
       <p className="footnote">
-        Portal Beta, versão {VERSAO_CONTEUDO}, com dados das Equipes 1 e 2, conteúdo da Equipe 3 e
+        Portal Escorpiões em Cotia, versão {VERSAO_CONTEUDO}, com dados das Equipes 1 e 2, conteúdo da Equipe 3 e
         painel da Equipe 4. Última atualização do conteúdo em {ULTIMA_ATUALIZACAO}.
       </p>
     </>

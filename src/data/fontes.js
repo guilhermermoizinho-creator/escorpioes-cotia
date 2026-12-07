@@ -101,13 +101,13 @@ export const historico = [
     data: '07/12/2026',
     versao: '1.3',
     descricao:
-      'Portal publicado no GitHub Pages. Conheça: ilustrações das três espécies (T. serrulatus, T. bahiensis e T. stigmurus) com dicas de como reconhecer cada uma, a pedido da professora. Atendimento: nova seção com endereço, telefone e horário da Prefeitura, do CAC, do Procon-SP de Caucaia do Alto, do CIT (sede e polos Granja Viana e Caucaia do Alto), da Ouvidoria, da Defesa Civil e da Guarda Civil Municipal. Fontes: links do IBGE (Cidades e Estados e tabela 9514 do SIDRA).',
+      'Portal publicado na internet. Conheça: ilustrações das três espécies (T. serrulatus, T. bahiensis e T. stigmurus) com dicas de como reconhecer cada uma. Atendimento: nova seção com endereço, telefone e horário da Prefeitura, do CAC, do Procon-SP de Caucaia do Alto, do CIT (sede e polos Granja Viana e Caucaia do Alto), da Ouvidoria, da Defesa Civil e da Guarda Civil Municipal. Fontes: links do IBGE (Cidades e Estados e tabela 9514 do SIDRA).',
   },
   {
     data: '16/11/2026',
     versao: '1.2',
     descricao:
-      'Portal Beta (Sprint 3). A página Dados de Cotia passa a ter o painel com filtros da Equipe 4 embutido no próprio portal (sem precisar de Python; a versão em Streamlit fica como apoio), com a base GOLD de 22/10/2026 tratada pela Equipe 2 (2016 a 01/09/2026): recorte por residência (moradores de Cotia, 72 casos; 13 municípios, 6.893 casos), filtros de período, sexo e faixa etária, taxas por 100 mil habitantes (geral e de 0 a 9 anos), raça/cor, escolaridade e gravidade por faixa etária, com "Sem informação" visível, 2026 em cinza e regra mínima de 20 casos para proteger a privacidade. Gravidade, soro e óbito não aparecem só para Cotia. Títulos falam em pessoas picadas, a pedido dos participantes do primeiro teste com usuários (12 e 13/11/2026). Textos ajustados ao checklist da Equipe 3 (15/11/2026).',
+      'A página Dados de Cotia passa a ter um painel com filtros, com a base de 22/10/2026 (2016 a 01/09/2026): recorte por residência (moradores de Cotia, 72 casos; 13 municípios, 6.893 casos), filtros de período, sexo e faixa etária, taxas por 100 mil habitantes (geral e de 0 a 9 anos), raça/cor, escolaridade e gravidade por faixa etária, com "Sem informação" visível, 2026 em cinza e regra mínima de 20 casos para proteger a privacidade. Gravidade, soro e óbito não aparecem só para Cotia. Títulos falam em pessoas picadas, a pedido dos participantes do primeiro teste com usuários (12 e 13/11/2026). Textos revisados em 15/11/2026.',
   },
   {
     data: '19/10/2026',

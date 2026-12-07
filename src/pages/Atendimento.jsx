@@ -67,8 +67,7 @@ export default function Atendimento() {
           ))}
         </div>
         <p className="section__hint" style={{ marginTop: 'var(--sp-4)' }}>
-          Contatos levantados pela equipe em 02/12/2026. Úteis para pedir informações e
-          encaminhamentos à Prefeitura (por exemplo, sobre terrenos e limpeza urbana).
+          Úteis para pedir informações e encaminhamentos à Prefeitura (por exemplo, sobre terrenos e limpeza urbana).
         </p>
       </Section>
 

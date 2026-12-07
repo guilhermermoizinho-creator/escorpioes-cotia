@@ -49,8 +49,7 @@ export default function Faq() {
 
       <Section>
         <Alert variant="info" title="Não encontrou sua dúvida?">
-          O portal está em construção e novas perguntas serão incluídas conforme o retorno da
-          população e das equipes de saúde. Sugestões podem ser encaminhadas pelo canal municipal
+          Novas perguntas são incluídas conforme o retorno da população e das equipes de saúde. Sugestões podem ser encaminhadas pelo canal municipal
           indicado na página de atendimento.
         </Alert>
       </Section>

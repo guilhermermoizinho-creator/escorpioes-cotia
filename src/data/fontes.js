@@ -101,7 +101,7 @@ export const historico = [
     data: '07/12/2026',
     versao: '1.3',
     descricao:
-      'Portal publicado no GitHub Pages. Conheça: ilustrações das três espécies (T. serrulatus, T. bahiensis e T. stigmurus) com dicas de como reconhecer cada uma, a pedido da professora. Atendimento: nova seção com endereço, telefone e horário da Prefeitura, do CAC, do Procon-SP de Caucaia do Alto e do CIT. Fontes: links do IBGE (Cidades e Estados e tabela 9514 do SIDRA).',
+      'Portal publicado no GitHub Pages. Conheça: ilustrações das três espécies (T. serrulatus, T. bahiensis e T. stigmurus) com dicas de como reconhecer cada uma, a pedido da professora. Atendimento: nova seção com endereço, telefone e horário da Prefeitura, do CAC, do Procon-SP de Caucaia do Alto, do CIT (sede e polos Granja Viana e Caucaia do Alto), da Ouvidoria, da Defesa Civil e da Guarda Civil Municipal. Fontes: links do IBGE (Cidades e Estados e tabela 9514 do SIDRA).',
   },
   {
     data: '16/11/2026',

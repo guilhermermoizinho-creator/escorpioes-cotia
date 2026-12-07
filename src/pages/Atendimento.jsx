@@ -83,7 +83,7 @@ export default function Atendimento() {
       <Section
         title="Outros contatos da Prefeitura"
         icon={Landmark}
-        hint="Atendimento administrativo — não atendem picadas"
+        hint="Não atendem picadas: nesse caso, ligue SAMU 192"
       >
         <div className="grid grid--wide">
           {contatosPrefeitura.map((unidade) => (

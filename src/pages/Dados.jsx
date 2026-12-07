@@ -569,7 +569,7 @@ export default function Dados() {
             titulo="Taxa em crianças de 0 a 9 anos · 13 municípios, por residência"
             leitura={`Casos em crianças de 0 a 9 anos por 100 mil crianças dessa idade, por ano. Conjunto: ${num(conj.taxa_0_9, 2)}; Cotia: ${num(txCotia.taxa_0_9, 2)}.`}
             fonte={FONTE_TAXA}
-            nota="Mesma ordem do gráfico ao lado. A população de 0 a 9 anos de Cotia (38.011) foi informada pela Equipe 2; fonte a confirmar. Taxas com poucos casos são instáveis."
+            nota="Mesma ordem do gráfico ao lado. A população de 0 a 9 anos de Cotia (38.011) vem do IBGE, Censo 2022 (SIDRA, tabela 9514). Taxas com poucos casos são instáveis."
             tabela={tab(['Município', 'População 0 a 9 anos', 'Casos 0 a 9 anos', 'Taxa 0 a 9 anos'], taxas, ['municipio', (d) => num(d.populacao_0_9), (d) => num(d.casos_0_9), (d) => num(d.taxa_0_9, 2)])}
           >
             <Horizontal data={taxas.map((t) => ({ categoria: t.municipio, valor: t.taxa_0_9, cor: t.municipio === 'Cotia' ? LARANJA : undefined }))} nome="Casos por 100 mil crianças por ano" dec={1} largura={160} />

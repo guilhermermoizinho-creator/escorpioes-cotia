@@ -5,14 +5,12 @@ import {
   ExternalLink,
   FileText,
   Landmark,
-  ListTodo,
 } from 'lucide-react'
 
 import Alert from '../components/Alert.jsx'
 import Badge from '../components/Badge.jsx'
 import PageHeader from '../components/PageHeader.jsx'
 import PageNav from '../components/PageNav.jsx'
-import PlaceholderNote from '../components/PlaceholderNote.jsx'
 import Section from '../components/Section.jsx'
 import {
   ULTIMA_ATUALIZACAO,
@@ -20,14 +18,11 @@ import {
   basesDeDados,
   historico,
   orgaos,
-  pendencias,
   referencias,
 } from '../data/fontes.js'
 
 function LinkOuPendente({ url, rotulo = 'Acessar site oficial' }) {
-  if (!url) {
-    return <p className="source-item__link is-placeholder">Link a confirmar</p>
-  }
+  if (!url) return null
   return (
     <a className="source-item__link" href={url} target="_blank" rel="noreferrer noopener">
       {rotulo}
@@ -46,7 +41,7 @@ export default function Fontes() {
         lead="Origem das informações publicadas, órgãos de referência e registro de atualizações do portal."
       />
 
-      <div className="grid grid--3">
+      <div className="grid grid--2">
         <article className="stat-card">
           <p className="stat-card__head">
             <CalendarClock size={15} strokeWidth={2.2} aria-hidden="true" />
@@ -67,17 +62,6 @@ export default function Fontes() {
             {VERSAO_CONTEUDO}
           </p>
           <p className="stat-card__foot">Estrutura inicial do portal.</p>
-        </article>
-
-        <article className="stat-card">
-          <p className="stat-card__head">
-            <ListTodo size={15} strokeWidth={2.2} aria-hidden="true" />
-            Pendências
-          </p>
-          <p className="stat-card__value" style={{ fontSize: '1.5rem' }}>
-            {pendencias.length}
-          </p>
-          <p className="stat-card__foot">Itens a confirmar antes da publicação definitiva.</p>
         </article>
       </div>
 
@@ -152,25 +136,6 @@ export default function Fontes() {
               </div>
             </article>
           ))}
-        </div>
-
-        <div style={{ marginTop: 'var(--sp-4)' }}>
-          <PlaceholderNote>
-            Os endereços eletrônicos das fontes serão inseridos após conferência da equipe
-            responsável. Edite <code>src/data/fontes.js</code> para preenchê-los.
-          </PlaceholderNote>
-        </div>
-      </Section>
-
-      <Section title="Pendências antes da publicação" icon={ListTodo}>
-        <div className="card card--plain">
-          <ol style={{ margin: 0, paddingLeft: '1.2rem', color: 'var(--ink-muted)' }}>
-            {pendencias.map((item) => (
-              <li key={item} style={{ fontSize: '0.875rem', lineHeight: 1.6 }}>
-                {item}
-              </li>
-            ))}
-          </ol>
         </div>
       </Section>
 

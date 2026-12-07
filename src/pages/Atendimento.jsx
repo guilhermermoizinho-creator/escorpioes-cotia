@@ -4,21 +4,18 @@ import Alert from '../components/Alert.jsx'
 import Badge from '../components/Badge.jsx'
 import PageHeader from '../components/PageHeader.jsx'
 import PageNav from '../components/PageNav.jsx'
-import PlaceholderNote from '../components/PlaceholderNote.jsx'
 import Section from '../components/Section.jsx'
 import UnitCard from '../components/UnitCard.jsx'
 import { canaisMunicipais, contatosPrefeitura, triagem, unidades } from '../data/atendimento.js'
 
 export default function Atendimento() {
-  const pendentes = unidades.filter((unidade) => !unidade.verificado).length
-
   return (
     <>
       <PageHeader
         eyebrow="Rede de atendimento"
         icon={Stethoscope}
         title="Atendimento em Cotia"
-        lead="Onde procurar ajuda em caso de picada e para avisar sobre escorpiões. Os dados de contato são publicados somente após confirmação junto às fontes oficiais do município."
+        lead="Onde procurar ajuda em caso de picada e para avisar sobre escorpiões."
       />
 
       <Section title="Para onde ir em cada situação" icon={Compass}>
@@ -47,27 +44,7 @@ export default function Atendimento() {
         </div>
       </Section>
 
-      <Section
-        title="Unidades e serviços"
-        icon={Building2}
-        hint={
-          pendentes
-            ? `${pendentes} de ${unidades.length} unidades aguardando dados oficiais`
-            : 'Todos os dados confirmados'
-        }
-      >
-        {pendentes > 0 && (
-          <div style={{ marginBottom: 'var(--sp-4)' }}>
-            <PlaceholderNote>
-              Só aparecem os contatos já confirmados em fonte oficial (telefone e e-mail da
-              Vigilância Ambiental). Endereço, telefone e horário do Hospital Regional e a situação
-              atual do soro aguardam confirmação. Nenhum dado foi presumido ou inventado. Para
-              publicar, edite <code>src/data/atendimento.js</code> e marque{' '}
-              <code>verificado: true</code>.
-            </PlaceholderNote>
-          </div>
-        )}
-
+      <Section title="Unidades e serviços" icon={Building2}>
         <div className="grid grid--wide">
           {unidades.map((unidade) => (
             <UnitCard key={unidade.id} unit={unidade} />
@@ -75,8 +52,7 @@ export default function Atendimento() {
         </div>
 
         <p className="section__hint" style={{ marginTop: 'var(--sp-4)' }}>
-          O botão “Ver localização” abre uma busca no Google Maps pelo nome do serviço em Cotia.
-          Após a confirmação dos endereços, a busca passa a apontar para o local exato.
+          O botão “Ver localização” abre o serviço no Google Maps.
         </p>
       </Section>
 
@@ -104,9 +80,7 @@ export default function Atendimento() {
                 <Phone size={16} strokeWidth={2.2} aria-hidden="true" />
                 {canal.nome}
               </h3>
-              <p className={canal.valor ? 'card__text' : 'card__text is-placeholder'}>
-                {canal.valor || 'A confirmar com a fonte oficial'}
-              </p>
+              <p className="card__text">{canal.valor}</p>
             </article>
           ))}
         </div>

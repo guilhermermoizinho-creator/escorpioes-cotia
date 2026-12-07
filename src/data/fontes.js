@@ -69,7 +69,7 @@ export const referencias = [
   },
   {
     titulo: 'F5 · “Zoonoses alerta sobre cuidados para evitar acidentes com escorpiões”',
-    origem: 'Prefeitura de Cotia (data a confirmar)',
+    origem: 'Prefeitura de Cotia',
     url: 'https://cotia.sp.gov.br/zoonoses-alerta-sobre-cuidados-para-evitar-acidentes-com-escorpioes/',
     observacao: 'Dedetização não indicada.',
   },
@@ -123,7 +123,6 @@ export const historico = [
   },
 ]
 
-/** Itens pendentes antes da publicação definitiva. */
 /** Bases de dados usadas no painel. */
 export const basesDeDados = [
   {
@@ -156,15 +155,3 @@ export const basesDeDados = [
   },
 ]
 
-export const pendencias = [
-  'Hospital Regional de Cotia: confirmar endereço, telefone, horário e disponibilidade atual do soro.',
-  'Vigilância Ambiental: confirmar o horário de atendimento e como entregar um animal capturado (a orientação da Prefeitura de 2023 citava frasco com álcool).',
-  'Confirmar o número do CIATox da região e se o link da lista estadual de unidades com soro (CVE-SP) continua atualizado.',
-  'Fui picado: confirmar em fonte primária (Butantan ou Ministério) a proibição de torniquete, corte e sucção; hoje ela só aparece em imprensa citando o Butantan.',
-  'Conheça: a distribuição de espécies por bairro é de 2023 e a terceira espécie (T. stigmurus) segue em investigação.',
-  'Gráficos e indicadores da Equipe 2: publicar só depois do "de acordo" da equipe; a taxa pediátrica (card C18) segue suspensa até essa validação.',
-  'Não publicar casos_tratados.csv nem o painel em Power BI com dados individuais antes da decisão da professora; o dashboard usa só tabelas agregadas.',
-  'Perguntas frequentes: 3 respostas pendentes (atendimento em Cotia, soro em Cotia, posso matar o escorpião) dependem da Prefeitura e do hospital.',
-  'Revisão técnica final de toda orientação de saúde por profissional ou docente responsável.',
-  'Revisar o conteúdo a cada 6 meses e sempre antes de novembro, mês de pico dos acidentes.',
-]

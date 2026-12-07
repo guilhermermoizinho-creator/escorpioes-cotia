@@ -106,18 +106,10 @@ Para adicionar, remover ou reordenar itens do menu, edite apenas `src/data/navig
 
 ---
 
-## Dados ainda pendentes
+## Atualizando contatos
 
-O portal **não inventa telefone, endereço, horário nem estatística**. O que não foi confirmado
-aparece na tela como *"A confirmar com a fonte oficial"*. A lista atualizada fica na página
-**Fontes e atualização** (`pendencias` em `src/data/fontes.js`); os principais:
-
-- Hospital Regional de Cotia: endereço, telefone, horário e disponibilidade do soro;
-- horário de atendimento da Vigilância Ambiental;
-- número do CIATox da região.
-
-Para publicar um dado novo, preencha o campo em `src/data/atendimento.js` e marque
-`verificado: true`.
+Endereços, telefones e horários ficam em `src/data/atendimento.js`. Campo vazio simplesmente
+não aparece na tela; para mostrar um dado novo, basta preenchê-lo.
 
 ---
 

@@ -1,20 +1,8 @@
 /* =========================================================
    Dados de atendimento.
 
-   ATENÇÃO À EQUIPE DE CONTEÚDO
-   ---------------------------------------------------------
-   Nenhum endereço, telefone ou horário municipal foi preenchido
-   com dado inventado. Os campos vazios ficam assim de propósito
-   e a interface os exibe como "A confirmar com a fonte oficial".
-
-   Preenchidos em 19/10/2026 a partir do Pacote de Conteúdo da
-   Equipe 3 (fonte F3 — Prefeitura de Cotia, 17/09/2026):
-   - Hospital Regional de Cotia como referência para peçonhentos;
-   - telefone e e-mail da Vigilância Ambiental.
-   Endereço, telefone e horário do hospital, situação do soro,
-   horário da Vigilância e número do CIATox seguem pendentes.
-
-   Para publicar, preencha os campos e marque `verificado: true`.
+   Campo vazio não aparece na tela: para mostrar um endereço,
+   telefone ou horário novo, basta preencher o campo.
    ========================================================= */
 
 import { VIGILANCIA_AMBIENTAL } from './emergencia.js'
@@ -184,14 +172,10 @@ export const emergenciaNacional = [
   },
 ]
 
-/** Canais municipais e de apoio. `valor` vazio = aguardando confirmação oficial. */
+/** Canais municipais e de apoio. */
 export const canaisMunicipais = [
   { nome: 'Vigilância Ambiental — telefone', valor: VIGILANCIA_AMBIENTAL.telefone },
   { nome: 'Vigilância Ambiental — e-mail', valor: VIGILANCIA_AMBIENTAL.email },
-  { nome: 'Vigilância Ambiental — horário de atendimento', valor: '' },
-  { nome: 'Hospital Regional de Cotia — endereço, telefone e soro', valor: '' },
-  { nome: 'Centro de Informação e Assistência Toxicológica (CIATox) da região', valor: '' },
-  { nome: 'Lista estadual de unidades com soro (CVE-SP)', valor: '' },
 ]
 
 /** Orientação de triagem: para onde ir em cada situação. */
@@ -213,7 +197,7 @@ export const triagem = [
   },
   {
     situacao: 'Dúvidas toxicológicas',
-    acao: 'O Ministério da Saúde recomenda contatar o Centro de Informação e Assistência Toxicológica (CIATox) da sua região. Número a confirmar.',
+    acao: 'O Ministério da Saúde recomenda contatar o Centro de Informação e Assistência Toxicológica (CIATox) da sua região.',
     tom: 'green',
   },
 ]

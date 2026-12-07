@@ -1,30 +1,23 @@
 import { Clock, Mail, MapPin, Phone, Stethoscope } from 'lucide-react'
 
-import Badge from './Badge.jsx'
-
-const PLACEHOLDER = 'A confirmar com a fonte oficial'
-
 function Field({ icon: Icon, label, value }) {
-  const pending = !value
+  if (!value) return null
   return (
     <li>
       <Icon size={15} strokeWidth={2.1} aria-hidden="true" />
       <div>
         <span className="unit-card__label">{label}</span>
-        <span className={pending ? 'is-placeholder' : 'unit-card__value'}>
-          {value || PLACEHOLDER}
-        </span>
+        <span className="unit-card__value">{value}</span>
       </div>
     </li>
   )
 }
 
 /**
- * Card de unidade de atendimento.
- * Campos vazios aparecem explicitamente como pendentes de dado oficial.
+ * Card de unidade de atendimento. Campos vazios não aparecem.
  */
 export default function UnitCard({ unit }) {
-  const { nome, endereco, telefone, email, horario, tipo, mapsQuery, verificado } = unit
+  const { nome, endereco, telefone, email, horario, tipo, mapsQuery } = unit
   const query = mapsQuery || (endereco ? `${nome}, ${endereco}` : `${nome}, Cotia, SP`)
   const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`
 
@@ -32,18 +25,13 @@ export default function UnitCard({ unit }) {
     <article className="unit-card">
       <div className="unit-card__head">
         <h3 className="unit-card__name">{nome}</h3>
-        {verificado ? (
-          <Badge tone="green">Verificado</Badge>
-        ) : (
-          <Badge tone="warning">Dados pendentes</Badge>
-        )}
       </div>
 
       <ul className="unit-card__list">
         <Field icon={Stethoscope} label="Tipo de atendimento" value={tipo} />
         <Field icon={MapPin} label="Endereço" value={endereco} />
         <Field icon={Phone} label="Telefone" value={telefone} />
-        {email !== undefined && <Field icon={Mail} label="E-mail" value={email} />}
+        <Field icon={Mail} label="E-mail" value={email} />
         <Field icon={Clock} label="Horário" value={horario} />
       </ul>
 

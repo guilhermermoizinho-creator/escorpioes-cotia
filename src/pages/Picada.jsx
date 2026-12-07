@@ -140,18 +140,12 @@ export default function Picada() {
       </Section>
 
       <Section title="Canais oficiais de Cotia" icon={Stethoscope}>
-        <p className="section__text" style={{ marginBottom: 'var(--sp-4)' }}>
-          Contatos publicados apenas depois de confirmados em fonte oficial. Nenhum telefone ou
-          endereço foi presumido.
-        </p>
-
         <div className="table-wrap">
           <table className="table">
             <thead>
               <tr>
                 <th scope="col">Canal</th>
                 <th scope="col">Contato</th>
-                <th scope="col">Situação</th>
               </tr>
             </thead>
             <tbody>
@@ -160,16 +154,7 @@ export default function Picada() {
                   <th scope="row" style={{ fontWeight: 600 }}>
                     {canal.nome}
                   </th>
-                  <td className={canal.valor ? '' : 'is-placeholder'}>
-                    {canal.valor || 'A preencher'}
-                  </td>
-                  <td>
-                    {canal.valor ? (
-                      <Badge tone="green">Confirmado</Badge>
-                    ) : (
-                      <Badge tone="warning">Aguardando dado oficial</Badge>
-                    )}
-                  </td>
+                  <td>{canal.valor}</td>
                 </tr>
               ))}
             </tbody>

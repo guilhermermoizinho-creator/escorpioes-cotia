@@ -151,10 +151,6 @@ export default function Encontrei() {
           <li>se o animal está contido ou se ainda circula livremente;</li>
           <li>se há crianças, idosos ou pessoas acamadas no imóvel.</li>
         </ul>
-        <p className="is-placeholder">
-          O horário de atendimento da Vigilância Ambiental ainda está sendo confirmado com a
-          Prefeitura.
-        </p>
       </Modal>
 
       <PageNav ids={['picada', 'atendimento', 'prevencao']} />

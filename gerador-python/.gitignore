@@ -1,0 +1,8 @@
+# Dados nunca vão para o repositório (nem os agregados gerados aqui)
+dados/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+__pycache__/
+.venv/

@@ -41,6 +41,9 @@ e em qualquer servidor estático sem configuração extra.
 O painel usa **somente tabelas agregadas** (`src/data/painel.json`). Nenhum dado individual de
 notificação está neste repositório.
 
+O `painel.json` é gerado pelos scripts em Python da pasta [`gerador-python/`](gerador-python/)
+(pandas + scipy, com uma versão do painel em Streamlit). A pasta tem só o código, sem os dados.
+
 ---
 
 ## Como executar

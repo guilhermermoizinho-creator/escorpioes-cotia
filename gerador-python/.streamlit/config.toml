@@ -1,0 +1,11 @@
+# Identidade visual do portal "Escorpiões em Cotia"
+[theme]
+base = "light"
+primaryColor = "#2a6b43"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f3f8f2"
+textColor = "#1f3327"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false

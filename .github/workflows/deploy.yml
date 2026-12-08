@@ -3,6 +3,9 @@ name: Publicar no GitHub Pages
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'gerador-python/**'
+      - '**.md'
   workflow_dispatch:
 
 permissions:
